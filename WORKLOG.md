@@ -9,7 +9,7 @@ sub-agent model. The `astra` alias and the new `gpt-6.3` alias resolve to
 explicit model ID stays selectable. `gpt-6.3-astra` and `gpt-6.2-astra` report
 the `astra` tier.
 
-Affected areas: `crates/neomax-core/src/providers/catalog/specs.rs`,
+Affected areas: `crates/neomax-core/src/providers/catalog/specs.rs`, the failover and model policy tests,
 `crates/neomax-core/src/providers/catalog/models.rs`,
 `crates/neomax-core/src/models.rs`, the alias and launcher tests,
 `AGENTS.md`, `README.md` and `docs/REFERENCE.md`. A config test that only
