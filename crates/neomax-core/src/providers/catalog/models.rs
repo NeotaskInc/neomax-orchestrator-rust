@@ -134,7 +134,8 @@ fn canonical_alias(engine: Engine, value: &str) -> Result<String> {
     let lower = value.to_ascii_lowercase();
     let canonical = match engine {
         Engine::Codex => match lower.as_str() {
-            "astra" | "gpt-6" | "gpt6" => "gpt-6-astra",
+            "astra" | "gpt-6.3" | "gpt6.3" => "gpt-6.3-astra",
+            "gpt-6" | "gpt6" => "gpt-6-astra",
             "gpt-6.1" | "gpt6.1" => "gpt-6.1-sol",
             "sol" => "gpt-6-sol",
             "gpt-5.6" | "gpt5.6" => "gpt-5.6-sol",
