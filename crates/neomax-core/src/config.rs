@@ -344,19 +344,6 @@ mod tests {
     }
 
     #[test]
-    fn defaults_match_the_release_contract() {
-        let models = ModelDefaults::default();
-        assert_eq!(models.for_engine(Engine::Claude), "claude-opus-5-5[1m]");
-        assert_eq!(models.for_engine(Engine::Codex), "gpt-6.1-sol");
-        assert_eq!(
-            models.for_engine(Engine::Opencode),
-            "opencode/big-pickle"
-        );
-        assert_eq!(models.for_engine(Engine::Kimi), "kimi-code/k3");
-        assert_eq!(models.for_engine(Engine::Grok), "grok-4.6");
-    }
-
-    #[test]
     fn state_paths_remain_compatible_with_existing_installations() {
         let temp = tempfile::tempdir().unwrap();
         let state = temp.path().join("state");

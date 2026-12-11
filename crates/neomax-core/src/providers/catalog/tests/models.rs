@@ -88,11 +88,12 @@ fn model_precedence_keeps_strict_defaults_and_passes_local_ids() {
 }
 
 #[test]
-fn sol_is_default_and_worker_family_aliases_remain_available() {
+fn astra_is_default_and_worker_family_aliases_remain_available() {
     let environment = MapEnvironment::default();
-    assert_eq!(default_model_id(Engine::Codex), "gpt-6.1-sol");
+    assert_eq!(default_model_id(Engine::Codex), "gpt-6.3-astra");
     for (alias, model) in [
-        ("astra", "gpt-6-astra"),
+        ("astra", "gpt-6.3-astra"),
+        ("gpt-6", "gpt-6-astra"),
         ("sol", "gpt-6-sol"),
         ("terra", "gpt-5.6-terra"),
         ("luna", "gpt-6-luna"),

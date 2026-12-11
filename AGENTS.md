@@ -90,7 +90,7 @@ described in `README.md`.
   worker scope. Do not create one global behavior that assumes every CLI has
   the same session model.
 - Preserve the strict defaults: Claude `claude-opus-5-5[1m]`, Codex
-  `gpt-6.1-sol`, OpenCode `opencode/big-pickle`, Kimi `kimi-code/k3`,
+  `gpt-6.3-astra`, OpenCode `opencode/big-pickle`, Kimi `kimi-code/k3`,
   Grok `grok-4.6`, and Antigravity `gemini-4-neon` at effort `high`.
 - Antigravity keeps its Google sign-in in the operating-system keyring and
   its state under `~/.gemini`; Neomax never reads the keyring and never

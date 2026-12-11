@@ -166,7 +166,7 @@ project selection, and provider priority. Explicit choices win.
 | Provider | Default model | Launch or sign in |
 | --- | --- | --- |
 | Claude | `claude-opus-5-5[1m]` | `neomax claude [ACCOUNT]` |
-| Codex | `gpt-6.1-sol` | `neomax codex [ACCOUNT]` |
+| Codex | `gpt-6.3-astra` | `neomax codex [ACCOUNT]` |
 | OpenCode | `opencode/big-pickle` | `neomax opencode [ACCOUNT]` |
 | Kimi | `kimi-code/k3` | `neomax kimi [ACCOUNT]` |
 | Grok | `grok-4.6` | `neomax grok [ACCOUNT]` |

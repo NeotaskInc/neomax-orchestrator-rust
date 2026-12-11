@@ -119,7 +119,7 @@ fn universal_launch_selects_the_only_connected_provider_and_runs_the_fake_cli() 
 fn each_provider_pinned_launcher_selects_its_provider_without_authenticating_any_other() {
     let cases = [
         ("cmax", Engine::Claude, "claude-opus-5-5[1m]"),
-        ("cdxmax", Engine::Codex, "gpt-6.1-sol"),
+        ("cdxmax", Engine::Codex, "gpt-6.3-astra"),
         ("ocmax", Engine::Opencode, "opencode/big-pickle"),
         ("kmax", Engine::Kimi, "kimi-code/k3"),
         ("gmax", Engine::Grok, "grok-4.6"),
