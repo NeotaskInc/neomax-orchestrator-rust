@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Neomax Rust development guide for Claude Code
 
 `AGENTS.md` is the canonical provider-neutral development contract for this
